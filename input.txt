@@ -1,0 +1,5 @@
+This is the first line of the input file.
+Python is a powerful programming language.
+Data structures and algorithms are fundamental concepts.
+File processing is an important skill to learn.
+Welcome to the world of programming and problem solving.
