@@ -55,7 +55,7 @@ This program implements robust error handling for the following scenarios:
 ## 📂 File Structure
 
 ```
-Assignment_4/
+python-filehandling-week-4/
 ├── file_processor.py    # Main program with error handling
 ├── input.txt           # Sample input file
 ├── output.txt          # Generated output file (after running)
